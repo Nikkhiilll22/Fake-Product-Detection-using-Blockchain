@@ -1,0 +1,631 @@
+body {
+  background-color: hsl(242, 81%, 6%); /* Main page background color */
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  height: 100%; /* Full viewport height */
+}
+
+.App {
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  background-image: url("C:\Users\nikkh\Downloads\sddefault.jpg"); /* Relative path to background image */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh; /* Full height of viewport */
+  color: #fff; /* White text for contrast */
+  padding: 0;
+}
+
+
+
+
+
+
+
+nav {
+  display: flex;
+  justify-content: space-between; /* Align left, center, and right sections */
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.7); /* Semi-transparent black */
+  padding: 10px 20px;
+  height: 70px;
+  position: absolute;
+  top: 0PX;
+  
+}
+
+.left {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+  text-align: left;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  margin-left: 650px;
+  flex-grow: 1; /* Allow center section to expand */
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  margin: 0 35px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 1rem;
+}
+
+nav ul li a:hover {
+  font-size: 1.01rem;
+}
+
+.right {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+
+
+main hr{
+  border:0;
+  background: #9c97f1;
+  height: 1.2px;
+  margin: 40px 84px;
+}
+.connect-wallet {
+  position: absolute;
+  top: 20px; /* Distance from the top */
+  right: 20px; /* Distance from the right */
+  padding: 10px 20px;
+  border: 2px solid rgb(227, 218, 218); /* White border */
+  border-radius: 30px; /* Oval shape */
+  background-color: transparent; /* Transparent background */
+  color: whitesmoke; /* White text */
+  font-weight: bold; /* Bold text */
+  cursor: pointer;
+  font-size: 16px;
+  z-index: 1000; /* Ensure it stays on top */
+}
+
+.connect-wallet:hover {
+  background-color: rgba(255, 255, 255, 0.2); /* Slight hover effect */
+}
+
+button {
+  margin: 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+input {
+  margin: 5px;
+  padding: 10px;
+  width: 200px;
+}
+
+.action-buttons {
+  margin-top: 20px;
+}
+
+h3 {
+  margin-top: 20px;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  padding: 5px;
+ 
+  margin: 5px;
+  color: black; /* Make text visible */
+}
+
+section {
+  padding: 100px 0;
+  text-align: center;
+}
+
+.section1, .section2, .section3, .section4 {
+  background-color: transparent;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+ 
+.left {
+  text-align: left;
+  top: 200px;
+  font-size: 2rem;
+}
+.title{
+  position: absolute;
+  left: 0;
+}
+
+/* Container to position inputs on the right */
+.form-container {
+  position: absolute;
+  right: 220px; /* Adjust based on your layout */
+  top: 1200px;  /* Adjust based on your layout */
+  display: flex;
+  flex-direction: column; /* Stack inputs vertically */
+  align-items: flex-end;  /* Align items to the right */
+  width: 300px;  /* Adjust width of the input boxes */
+}
+
+.form-container input {
+  margin-bottom: 15px; /* Space between each input */
+  padding: 20px;
+  width: 150%; /* Make input take the full width of the container */
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.form-container button {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.form-container button:hover {
+  background-color: #0056b3; /* Change button color on hover */
+}
+
+.form-container2 {
+  position: absolute;
+  right: 1000px; /* Adjust based on your layout */
+  top: 1750px;  /* Adjust based on your layout */
+  display: flex;
+  flex-direction: column; /* Stack inputs vertically */
+  align-items: flex-end;  /* Align items to the right */
+  width: 350px;  /* Adjust width of the input boxes */
+}
+
+.form-container2 input {
+  margin-bottom: 15px; /* Space between each input */
+  padding: 20px;
+  width: 150%; /* Make input take the full width of the container */
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.form-container2 button {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.form-container2 button:hover {
+  background-color: #0056b3; /* Change button color on hover */
+}
+
+.form-container3 {
+  position: absolute;
+  right: 200px; /* Adjust based on your layout */
+  top: 2350px;  /* Adjust based on your layout */
+  display: flex;
+  flex-direction: column; /* Stack inputs vertically */
+  align-items: flex-end;  /* Align items to the right */
+  width: 350px;  /* Adjust width of the input boxes */
+}
+
+.form-container3 input {
+  margin-bottom: 15px; /* Space between each input */
+  padding: 20px;
+  width: 150%; /* Make input take the full width of the container */
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.form-container3 button {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.form-container3 button:hover {
+  background-color: #0056b3; /* Change button color on hover */
+}
+
+.content-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 80%; /* Adjust width of the container */
+}
+
+.image-container {
+  flex: 1; /* The image will take 1 part of the space */
+text-align: left;
+  left: 20px;
+}
+
+.product-image {
+  max-width: 100%; /* Ensure the image is responsive */
+  top: 1200px;
+  border-radius: 8px;
+  left:20px /* Optional: Add rounded corners */
+}
+
+.text-container {
+  position: absolute;
+  top: 300px;
+  font-size: 5rem;
+  font-weight: bold;
+  color: #3f3d3d;
+}
+
+.animated-text {
+  color: #1a73e8; /* You can change the color */
+  border-right: 2px solid black; /* Simulate a cursor */
+  padding-left: 5px;
+  animation: blinkCursor 1.5s steps(1) infinite normal;
+}
+
+/* Blinking cursor effect */
+@keyframes blinkCursor {
+  50% {
+    border-color: transparent;
+  }
+}
+.form-container6 {
+  display: flex; /* Use flexbox to align image and form side by side */
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  width: 100%;
+}
+
+.image-container {
+  position: absolute;
+  top: 1500000px;
+  left: 200px;
+  flex: 1; /* Occupies space on the left side */
+  margin-right: 20px;
+}
+
+.image-container img {
+  width: 100%; /* Adjust the width of the image */
+  max-width: 800px; /* Ensure the image doesn't get too big */
+  border-radius: 8px;
+  top: 1900px;
+}
+
+
+.image-container2 {
+  position: absolute;
+  top: 800px;
+  left: px;
+  flex: 1; /* Occupies space on the 
+  side */
+  margin-right: 20px;
+}
+
+.image-container2 img {
+  width: 100%; /* Adjust the width of the image */
+  height: auto;
+  max-width: 1200px; /* Ensure the image doesn't get too big */
+  border-radius: 8px;
+}
+
+.image-container3 {
+  position: absolute;
+  top: 800px;
+  left: px;
+  flex: 1; /* Occupies space on the left side */
+  margin-right: 20px;
+}
+
+.image-container3 img {
+  width: 100%; /* Adjust the width of the image */
+  height: auto;
+  max-width: 100px; /* Ensure the image doesn't get too big */
+  border-radius: 8px;
+}
+.credit-box {
+  width: 600px;
+  height: 320px;
+  top: 1450px;
+  left: 850px;
+  overflow: hidden; /* Hides the text that scrolls outside the box */
+  
+  position: relative;
+}
+
+.credit-content {
+  position: absolute;
+  top: 100%;
+  animation: scroll-up 10s linear infinite;
+}
+
+@keyframes scroll-up {
+  0% {
+    top: 100%;
+  }
+  100% {
+    top: -100%;
+  }
+}
+
+p {
+  margin: 20px;
+  line-height: 1.5;
+}
+
+.content {
+  flex: 1; /* This makes the content area take up the available space */
+  padding: 20px; /* Optional: To give some padding inside the content area */
+}
+
+.black-section {
+  background-color: black;
+  color: white;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 8px;
+  width: calc(100% - 40px); /* Adjust for margin */
+}
+
+.black-section ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.black-section li {
+  margin-bottom: 10px;
+}
+
+.neeche {
+  position: absolute;
+  left:0px; /* Adjust based on your layout */
+  top: 2600px;  /* Adjust based on your layout */
+  display: flex;
+  background-color: #5c48c04d;
+  flex-direction: column; /* Stack inputs vertically */
+  align-items: flex-end;  /* Align items to the right */
+  width: 1517px;  /* Adjust width of the input boxes */
+  height: 70px;
+}
+.neeche ul{
+  font-size: 2rem;
+  position: absolute;
+  left: 70px;
+  top: 55px;
+  
+}
+.neeche ul li{
+  text-align: left;
+  color: #878181;
+}
+
+.about{
+  font-size: 2.5rem;
+  position: absolute;
+  left: 60px;
+  top: 7px;
+}
+
+.image-container {
+  flex-shrink: 0;
+  position: absolute;
+  top: 800px;
+}
+
+.left-image {
+  width: 150px; /* Set your desired width */
+  height: auto;
+  object-fit: cover; /* Ensures the image fits without distortion */
+  border-radius: 10px; /* Optional: Rounded corners */
+}
+
+.movedown{
+  margin-top: 300px;
+}
+
+/* App.css */
+
+.signup {
+  background-image: url("C:\Users\nikkh\Downloads\sddefault.jpg"); /* Update with relative path */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* Full height of the viewport */
+}
+
+.auth-container {
+  background-color: transparent;
+  padding: 2rem;
+  border-radius: 8px;
+  left: -45px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  background-color: rgba(0, 0, 0, 0.7);
+  width: 800px;
+  height: 300px;
+  text-align: center;
+  position: relative;
+  margin-top: 60px;
+}
+
+.header-title {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 40px;
+  font-weight: bold;
+  color: whitesmoke;
+}
+
+
+
+h2 {
+  margin-top: 1.5rem;
+  color: white;
+  size: 6rem;
+}
+
+.signup-form input[type="text"],
+.signup-form input[type="password"]{
+  width: 100%;
+  padding: 0.8rem;
+  margin: 0.5rem 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+
+
+.signup-form button {
+  background-color: #4caf50; /* Green background for the button */
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  width:200px
+}
+
+.signup-form button:hover {
+  background-color: #45a049;
+}
+
+.success {
+  color: green;
+  margin-top: 1rem;
+}
+
+/* Common styles for both signup and login pages */
+.login {
+  background-image: url("C:\Users\nikkh\Downloads\sddefault.jpg"); /* Relative path to background image */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* Full height of viewport */
+}
+
+.uth-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.header-titles {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 40px;
+  font-weight: bold;
+  color: whitesmoke;
+}
+
+.auth-form-containers {
+  background-color: rgba(0, 0, 0, 0.7); /* Semi-transparent background */
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 400px; /* Restrict form width */
+  text-align: center;
+  margin-top: 60px;
+}
+
+h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.auth-form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+.auth-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.auth-form button:hover {
+  background-color: #45a049;
+}
+
+.error {
+  color: red;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.login-link {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #007bff;
+}
+
+.login-link a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
